@@ -1,3 +1,42 @@
+.hatter1 {
+    background-image: url('hatter.png');
+}
+
+
+
+.cim1 {
+    font-size: 92px;
+    text-align: center;
+}
+
+.keret1 {
+    border: 2px solid black;
+    text-align: center;
+    font-size: 52PX;
+    font-weight: bold;
+    margin-top: 30px;
+    width: 700px;
+    
+}
+
+.bold1 {
+    font-weight: 900;
+}
+
+.vonal1 {
+    border-bottom: 5px solid black;
+}
+
+.doboz:hover {
+    border: 5px solid black;
+
+}
+
+.kulsokeret1 {
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto
+
 #ZA_Biomok_body {
     background-image: url(https://images.nightcafe.studio/galleries/hFP8fyviCjEYUC6B6bCL/dark_and_mysterious_minecraft_cave--1--ohq5p.jpg);
     background-repeat: no-repeat;
