@@ -36,4 +36,10 @@
     width: 700px;
     margin-left: auto;
     margin-right: auto
+
+#ZA_Biomok_body {
+    background-image: url(https://images.nightcafe.studio/galleries/hFP8fyviCjEYUC6B6bCL/dark_and_mysterious_minecraft_cave--1--ohq5p.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: blue;
 }
