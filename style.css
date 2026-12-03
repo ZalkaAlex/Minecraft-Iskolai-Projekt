@@ -60,5 +60,10 @@ a:hover {
     background-image: url(https://images.nightcafe.studio/galleries/hFP8fyviCjEYUC6B6bCL/dark_and_mysterious_minecraft_cave--1--ohq5p.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    color: blue;
+    color: gray;
 }
+
+.ZA_Biom_bevezeto {
+    font-size: 37px;
+}
+
