@@ -14,6 +14,10 @@
     font-size: 52PX;
     font-weight: bold;
     width: 700px;
+    border-radius: 30px;
+    background-color: green;
+    color: rgb(4, 70, 4);
+    font-weight: bold;
 }
 
 .bold1 {
@@ -26,10 +30,12 @@
 
 .doboz1 {
     margin-top: 30px;
+    border-radius: 30px;
 }
 
 .doboz1:hover {
-    border: 5px solid green;
+    border: 5px solid rgb(4, 70, 4);
+    transform: scale(0.95)
 }
 
 a:hover {
@@ -44,6 +50,10 @@ a:hover {
 
 .zold1 {
     color: green;
+}
+
+.alcim1 {
+    text-align: center;
 }
 
 #ZA_Biomok_body {
