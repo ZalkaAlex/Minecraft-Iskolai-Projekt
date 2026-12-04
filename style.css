@@ -52,9 +52,30 @@ a:hover {
     color: green;
 }
 
-.alcim1 {
+
+#cimek {
     text-align: center;
 }
+
+.head1 {
+    border: 2px solid black;
+    width: 600px;
+    padding: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.balra1 {
+    float: left;
+    border: 2px solid black;
+    width: 600px;
+    padding: 30px;
+    margin: 40px;
+}
+
 
 #ZA_Biomok_body {
     background-image: url(https://art.pixilart.com/48da5ba0b6eb389.png);
