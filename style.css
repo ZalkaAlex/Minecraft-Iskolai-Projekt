@@ -57,13 +57,31 @@ a:hover {
 }
 
 #ZA_Biomok_body {
-    background-image: url(https://images.nightcafe.studio/galleries/hFP8fyviCjEYUC6B6bCL/dark_and_mysterious_minecraft_cave--1--ohq5p.jpg);
+    background-image: url(https://art.pixilart.com/48da5ba0b6eb389.png);
     background-repeat: no-repeat;
     background-size: cover;
-    color: gray;
+    color: sienna;
+    font-size: 20px;
 }
 
 .ZA_Biom_bevezeto {
     font-size: 37px;
+    text-align: center;
 }
+
+#ZA_div1 {
+    border: 5px solid saddlebrown;
+    float: left;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+#ZA_div2 {
+    border: 5px solid saddlebrown;
+    float: right;
+    margin-right: 50px;
+    margin-top: 10px;
+}
+
+
 
