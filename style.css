@@ -104,5 +104,48 @@ a:hover {
     margin-top: 10px;
 }
 
+#bodycs {
+    background-image: url(netherhatter.png);
+    color: #FFF1D6;
+    text-shadow: 2px 2px 4px #000000;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Minecraftia", monospace;
+}
 
+#csheader {
+    text-align: center;
+    background-color: rgba(122, 31, 31, 0.6);
+    padding: 30px 20px;
+    border-bottom: 3px solid orange;
+}
+
+@font-face {
+  font-family: "Minecraftia";
+  src: url("Minecraftia.ttf");
+}
+
+#cstartalom {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 10px 30px 30px 30px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 12px;
+    text-align: justify;
+}
+
+#csh2 {
+    color: orange;
+    border-bottom: 2px solid orange;
+    padding-bottom: 6px;
+    margin-top: 30px;
+}
+
+#kartya {
+    background-color: rgba(122, 31, 31, 0.8);
+    border-left: 6px solid orange;
+    padding: 10px;
+    margin-bottom: 12px;
+}
 
