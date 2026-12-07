@@ -57,15 +57,25 @@ a:hover {
     text-align: center;
 }
 
+.balra-szoveg1 {
+    float: left;
+    text-align: justify;
+    border: 1px solid black;
+}
+
 .head1 {
     border: 2px solid black;
-    width: 600px;
-    padding: 20px;
-    margin-top: 40px;
+    width: 900px;
+    height: 220px;
+    padding: 30px;
+    margin-top: 80px;
     margin-bottom: 40px;
     text-align: justify;
     margin-left: auto;
     margin-right: auto;
+    font-size: 24px;
+    background-image: url(divháttér.jpg);
+    background-size: 100% 100%;
 }
 
 .balra1 {
@@ -74,6 +84,12 @@ a:hover {
     width: 600px;
     padding: 30px;
     margin: 40px;
+}
+
+.jobbra {
+    float: right;
+    height: 200px;
+    padding: 20px;
 }
 
 
