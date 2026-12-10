@@ -165,3 +165,28 @@ a:hover {
     margin-bottom: 12px;
 }
 
+#csmobok {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 10px 30px 30px 30px;
+    background-color: rgba(122, 31, 31, 0.8);
+    border-radius: 12px;
+    text-align: center;
+    font-size: 30pt;
+}
+
+a:hover {
+    color: red
+}
+
+.cscolor {
+    color: red
+}
+
+#csmobokbc {
+    background-image: url(nethermobokhatter.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
