@@ -278,3 +278,10 @@ a:hover {
             width: auto;            
             object-fit: cover;
         }
+
+
+#netherkartya {
+    background-color: rgba(44, 41, 41, 0.8);
+    padding: 100px 300px 100px;
+    border: 10px solid black;
+}
