@@ -237,6 +237,9 @@ a:hover {
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
+    font-family: Arial;
+    color: gray;
+    font-size: 30px;
 }
 
 .ZA_h2 {
@@ -284,4 +287,26 @@ a:hover {
     background-color: rgba(44, 41, 41, 0.8);
     padding: 100px 300px 100px;
     border: 10px solid black;
+}
+
+#cskartya2 {
+    float: left;
+    width: 100px;
+    height: 300px;
+    margin: 1px;
+    padding: 100px;
+    background-color: rgb(24, 24, 24, 0.8);
+    border: 2px solid brown;
+    font-size: 13px;
+    margin-left: 200px
+}
+
+#csfejlec2 {
+    text-align: center;
+}
+
+#csimg2 {
+    width: 150px;
+    height: 150px;
+    text-align: center;
 }
