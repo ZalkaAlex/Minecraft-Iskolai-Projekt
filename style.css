@@ -141,34 +141,6 @@
     width: 900px;
 }
 
-
-#ZA_Biomok_body {
-    background-image: url(https://art.pixilart.com/48da5ba0b6eb389.png);
-    background-repeat: no-repeat;
-    background-size: cover;
-    color: rgb(0, 255, 76);
-    font-size: 20px;
-}
-
-.ZA_Biom_bevezeto {
-    font-size: 37px;
-    text-align: center;
-}
-
-#ZA_div1 {
-    border: 5px solid saddlebrown;
-    float: left;
-    margin-left: 50px;
-    margin-top: 10px;
-}
-
-#ZA_div2 {
-    border: 5px solid saddlebrown;
-    float: right;
-    margin-right: 50px;
-    margin-top: 10px;
-}
-
 #bodycs {
     background-image: url(netherhatter.png);
     color: #FFF1D6;
@@ -239,49 +211,49 @@ a:hover {
     background-attachment: fixed;
 }
 
-.ZA_h2 {
-    text-align: center;
-}
-
-.ZA_Bal {
-    float: left;
-}
-
-.ZA_Jobb {
-    float: right;
-}
-
-.ZA_teszt {
-    display: flex;
-    align-items: stretch;
-}
-        
-.ZA_Bal {
-            display: flex;          
-            align-items: center;   
-            gap: 20px;             
-            height: 500px;      
-        }
-        
-        .ZA_Biom_p {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            margin: 0;
-            height: 100%;
-            flex: 1;               
-            overflow-y: auto;   
-        }
-
-        .ZA_Biom_img {
-            height: 500px;          
-            width: auto;            
-            object-fit: cover;
-        }
-
-
 #netherkartya {
     background-color: rgba(44, 41, 41, 0.8);
     padding: 100px 300px 100px;
     border: 10px solid black;
+}
+
+.ZA_Bal,
+.ZA_Jobb {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.ZA_Bal img,
+.ZA_Jobb img {
+    max-width: 100%;
+    height: auto;
+    width: auto;
+}
+
+.ZA_Jobb img {
+    order: 2;
+}
+
+#ZA_Biomok_body {
+    background-image: url(https://www.minecraft.net/content/dam/minecraftnet/archive/edcc03be9f6e838c9c67e11df8cbab45-grassblock.jpg);
+    font-size: 25px;
+    text-align: justify;
+    color: #1add2b
+}
+
+h3 {
+    text-align: center;
+    font-weight: bold;
+}
+
+.ZA_Biom_bevezeto {
+    font-size: 37px;
+}
+
+.ZA_Biom_cim {
+    font-size: 65px;
+    text-align: center;
+    font-weight: bold;
 }
