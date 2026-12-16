@@ -251,8 +251,8 @@
     background-size: cover;
     background-attachment: fixed;
     font-family: Arial;
-    color: gray;
-    font-size: 30px;
+    color: white;
+    text-align: center;
 }
 
 #netherkartya {
@@ -262,15 +262,14 @@
 }
 
 #cskartya2 {
-    float: left;
-    width: 100px;
-    height: 300px;
-    margin: 1px;
-    padding: 100px;
-    background-color: rgb(24, 24, 24, 0.8);
-    border: 2px solid brown;
-    font-size: 13px;
-    margin-left: 200px
+    display: inline-block;
+    vertical-align: top;
+    width:250px;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgba(51, 7, 7, 0.8);
+    border: 4px solid orange;
+
 }
 
 #csfejlec2 {
@@ -322,4 +321,12 @@ h3 {
     font-size: 65px;
     text-align: center;
     font-weight: bold;
+}
+
+#csmobokh1 {
+    color: orange;
+}
+
+#cskartyak{
+    text-align: center;
 }
